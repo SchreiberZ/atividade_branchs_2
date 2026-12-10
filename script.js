@@ -1,6 +1,7 @@
 console.log("Sistema iniciado...");
 function logar() {}
 function cadastrar() {}
+function carregarerfil() {}
 function carregarPerfil() {}
 
 function selecionarPagamento(forma) {
